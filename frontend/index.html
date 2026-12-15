@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="form-box">
+        <h1 id="form-title">Register</h1>
+        <p id="message">Create your account</p>
+
+        <form id="auth-form">
+            <input type="text" id="name"
+                placeholder="Full Name">
+
+            <input type="email" id="email"
+                placeholder="Email Address" required>
+
+            <input type="password" id="password"
+                placeholder="Password" required minlength="8">
+
+            <button type="submit" id="submit-btn">
+                Register
+            </button>
+        </form>
+
+        <p id="toggle-text">
+            Already have an account?
+            <a href="#" id="toggle-link">Login</a>
+        </p>
+
+        <p id="status"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
