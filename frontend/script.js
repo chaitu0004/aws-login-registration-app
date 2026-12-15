@@ -49,7 +49,7 @@ form.addEventListener("submit", async (e) => {
         password: passwordInput.value
     };
 
-    const endpoint = isLogin ? "/api/login" : "/api/register";
+const API_URL = "https://9n483d2nj3.execute-api.ap-south-1.amazonaws.com";
 
     try {
         const response = await fetch(endpoint, {
